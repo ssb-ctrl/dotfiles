@@ -13,7 +13,6 @@ return {
 			typescript = { "eslint_d" },
 			cpp = { "cpplint" },
 			css = { "stylelint" },
-			html = { "htmllint" },
 			python = { "ruff" },
 		}
 

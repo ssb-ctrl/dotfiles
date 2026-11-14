@@ -26,9 +26,9 @@ hl.config({
 	-- ━━┛━━┛┛ ┛━━┛━━┛━━┛┛┛ ┛━━┛
 	scrolling = {
 		fullscreen_on_one_column = false,
-		column_width = 0.8,
+		column_width = 0.73,
 		follow_min_visible = 1,
-		focus_fit_method = 2,
+		focus_fit_method = 0,
 		direction = "right",
 	},
 
@@ -36,11 +36,11 @@ hl.config({
 	-- ┃ ┃┏━┛┃ ┃┏━┛┏┏┛┏━┃┃
 	-- ━━┛━━┛┛ ┛━━┛┛ ┛┛ ┛━━┛
 	general = {
-		border_size = 2,
-		gaps_in = 6,
-		gaps_out = 10,
+		border_size = 3,
+		gaps_in = 4,
+		gaps_out = 8,
 		-- gaps_workspaces = 0, -- [0,100] stacks with gaps_out
-		layout = "scrolling", -- Which layout to use. Options: "dwindle"/"master"/"scrolling"/"monocle"
+		layout = "dwindle", -- "dwindle"/"master"/"scrolling"/"monocle"
 		col = {
 			active_border = "0xff82aaff",
 			inactive_border = "0xff182323",
@@ -57,7 +57,7 @@ hl.config({
 		rounding = 12,
 		rounding_power = 8,
 		dim_inactive = true,
-		dim_strength = 0.2,
+		dim_strength = 0.15,
 
 		blur = {
 			enabled = false,
@@ -73,11 +73,11 @@ hl.config({
 
 		shadow = {
 			enabled = true,
-			range = 20,
-			render_power = 3,
-			color = "0x55000000",
-			offset = { 0, 1 },
-			scale = 1, -- [0.05,2.0]
+			range = 40,
+			render_power = 4,
+			color = "0x45000000",
+			-- offset = { 0, 6 },
+			scale = 1, -- [0.05,2.0]shadow = {
 		},
 
 		glow = {
@@ -92,15 +92,9 @@ hl.config({
 			samples = 15, -- [1-64] More will mean clearer blur, at the cost of more compute
 		},
 
-		-- wobble = {
-		-- 	enabled = false,
-		-- 	mesh = 12,
-		-- 	stiffness = 200, -- [0.0001, 1000]
-		-- 	mass = 1, -- [0.0001, 1000]
-		-- 	intensity = 0.4, -- [0,3]
-		-- 	value_epsilon = 0.25, -- [0,100]
-		-- 	velocity_epsilon = 2, -- [0,1000]
-		-- },
+		wobble = {
+			enabled = false,
+		},
 	},
 
 	-- ┏━┛┏━┛┏━┛━┏┛┃ ┃┏━┃┏━┛┏━┛

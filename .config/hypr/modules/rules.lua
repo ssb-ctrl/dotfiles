@@ -1,6 +1,7 @@
--- ┃┃┃┛┏━ ┏━ ┏━┃┃┃┃┏━┛
--- ┃┃┃┃┃ ┃┃ ┃┃ ┃┃┃┃━━┃
--- ━━┛┛┛ ┛━━ ━━┛━━┛━━┛
+-- ┃┃┃┛┏━ ┏━ ┏━┃┃┃┃
+-- ┃┃┃┃┃ ┃┃ ┃┃ ┃┃┃┃
+-- ━━┛┛┛ ┛━━ ━━┛━━┛
+
 hl.window_rule({
 	name = "Ignore maximize requests from apps",
 	match = {
@@ -20,3 +21,16 @@ hl.window_rule({
 	},
 	no_focus = true,
 })
+
+-- ┃  ┏━┃┃ ┃┏━┛┏━┃
+-- ┃  ┏━┃━┏┛┏━┛┏┏┛
+-- ━━┛┛ ┛ ┛ ━━┛┛ ┛
+
+-- ┃┃┃┏━┃┏━┃┃ ┃┏━┛┏━┃┏━┃┏━┛┏━┛
+-- ┃┃┃┃ ┃┏┏┛┏┛ ━━┃┏━┛┏━┃┃  ┏━┛
+-- ━━┛━━┛┛ ┛┛ ┛━━┛┛  ┛ ┛━━┛━━┛
+hl.workspace_rule({ workspace = "1", layout = "scrolling" })
+hl.workspace_rule({ workspace = "2", layout = "scrolling" })
+hl.workspace_rule({ workspace = "3", layout = "scrolling" })
+hl.workspace_rule({ workspace = "4", layout = "scrolling" })
+hl.workspace_rule({ workspace = "5", layout = "scrolling" })

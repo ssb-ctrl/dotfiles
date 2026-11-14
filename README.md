@@ -21,7 +21,8 @@ List of applications and tools I use.
 | System info 🖼️         | fastfetch                              |
 | File Manager 📁        | thunar, yazi                           |
 | Editor 📝              | neovim                                 |
-| Browser 🌐             | zen, helium                            |
+| Browser 🌐             | zen, helium, librewolf                 |
+| Game Launcher 🎮       | lutris + steam                         |
 | Status Bar 📊          | waybar                                 |
 | Launcher 🚀            | fuzzel                                 |
 | Notifications 🔔       | mako                                   |
@@ -45,6 +46,9 @@ List of applications and tools I use.
 | Global Theme 🎨        | tokyonight moon                        |
 | Icons Theme 🎨         | kora + neuwaita                        |
 | Cursor Theme 🎨        | bibata-modern-ice                      |
+| VM 🖥️                  | qemu/kvm + virt-manager                |
+| Torrent client 🧲      | qbittorrent                            |
+| Download manager 🌐    | free-download-manager                  |
 
 ## 📸 More Screenshots
 

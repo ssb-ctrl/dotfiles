@@ -39,5 +39,5 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("hyprpm reload")
 
 	-- Greetings
-	hl.exec_cmd('notify-send "Hyprland" "Welcome Back, Satya" -u normal -i ~/Pictures/icons/hyprland.png')
+	hl.exec_cmd("$HOME/.local/bin/scripts/welcome")
 end)

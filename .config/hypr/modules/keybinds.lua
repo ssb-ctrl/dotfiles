@@ -108,19 +108,31 @@ hl.bind("CTRL+ALT+P", function()
 end)
 
 -- Zoom
--- hl.bind(mainMod .. "+Down", function()
--- 	local value = hl.exec_cmd("hyprctl getoption cursor:zoom_factor -j | jq '.float*1.1'")
--- 	hl.exec_cmd("hyprctl -q keyword cursor:zoom_factor" .. value)
--- end)
--- hl.bind(mainMod .. "+Up", function()
--- 	hl.exec_cmd(
--- 		"hyprctl -q keyword cursor:zoom_factor $(hyprctl getoption cursor:zoom_factor -j | jq '(.float*0.9) | if . < 1 then .=1 else . end')"
--- 	)
--- end)
--- hl.bind(mainMod .. "+mouse:274", function()
--- 	hl.exec_cmd("hyprctl -q keyword cursor:zoom_factor 1")
--- end)
+hl.bind(mainMod .. "+Up", function()
+	local cur_zoom_level = hl.get_config("cursor:zoom_factor")
+	hl.config({
+		cursor = {
+			zoom_factor = cur_zoom_level * 1.1, -- zoom in by 10%
+		},
+	})
+end, { repeating = true })
+hl.bind(mainMod .. "+Down", function()
+	local cur_zoom_level = hl.get_config("cursor.zoom_factor")
+	hl.config({
+		cursor = {
+			zoom_factor = math.max(1.0, cur_zoom_level * 0.9),
+		},
+	})
+end, { repeating = true })
+hl.bind(mainMod .. "+mouse:274", function()
+	hl.config({
+		cursor = {
+			zoom_factor = 1.0,
+		},
+	})
+end, { mouse = true })
 
+--
 -- Capslock toggle
 -- hl.bind("Caps_Lock", function()
 -- 	hl.exec_cmd("$HOME/.local/bin/scripts/capslock")

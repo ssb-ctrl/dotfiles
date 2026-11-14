@@ -72,7 +72,7 @@ window#waybar {
 tooltip {
   font-weight: 400;
   background-color: @bg;
-  border: 1px solid @blue;
+  border: 1.5px solid @blue;
   border-radius: 6px;
   color: @fg;
 }
@@ -230,7 +230,7 @@ button {
   background-color: @blue;
   color: @fg-alt;
   font-weight: 900;
-  padding: 0px 10px;
+  /* padding: 0px 10px; */
 }
 
 #workspaces button.urgent {
@@ -300,7 +300,7 @@ button {
 #pulseaudio.bluetooth {
   /* background-color: #1d9bf0; */
   background-color: #5bd6f7;
-  color: #000000;
+  color: #1d2238;
   font-weight: 600;
 }
 
@@ -313,15 +313,16 @@ button {
   border-radius: 6px;
   color: @fg;
   background-color: #303060;
-  /* top bottom right left */
   margin: 3px 3px 3px 2px;
   padding-right: 6px;
   padding-left: 6px;
+  padding-top: 1px;
+  font-size: 13px;
 }
 
 #custom-mic.muted {
-  padding-right: 7px;
-  padding-left: 7px;
+  padding-right: 5px;
+  padding-left: 6px;
   color: @fg-dark;
 }
 

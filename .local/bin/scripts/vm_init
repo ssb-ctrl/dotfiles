@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+
+sudo pacman -S qemu-full libvirt virt-manager swtpm --needed
+# swtpm for windows

@@ -3,8 +3,8 @@ show_hidden = false
 show_symlink = true
 ratio = [2,4,3]
 sort_dir_first = true
-sort_by = "extension"
-linemode = "size"
+sort_by = "natural"
+linemode = "none"
 
 [preview]
 wrap = "no" 

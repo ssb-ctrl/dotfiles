@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+
+UNAME=$(whoami)
+notify-send "Hyprland" "Welcome $UNAME" -u normal -i ~/Pictures/icons/hyprland.png

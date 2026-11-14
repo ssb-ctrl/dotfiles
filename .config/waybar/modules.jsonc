@@ -58,13 +58,13 @@
     "format": "{}",
     "on-click": "/home/$USER/.local/bin/scripts/hyprsunset_toggle",
     "return-type": "json",
-    "interval": 2,
+    "interval": 1,
     "tooltip": true
   },
   "custom/powerprofile": {
     "exec": "/home/$USER/.local/bin/scripts/powerprofile_status",
     "on-click": "/home/$USER/.local/bin/scripts/powerprofile_toggle",
-    "interval": 2,
+    "interval": 1,
     "return-type": "json",
     "tooltip": true
   },
@@ -137,8 +137,8 @@
     },
     "format": "{icon}",
     "sort-by-number": true,
-    "on-click": "activate",
-    // "on-click-1": "hyprctl dispatch \"hl.dsp.focus({ workspace = 1 })\""
+    // "on-click": "activate",
+    "on-click": "hyprctl dispatch \"hl.dsp.focus()\""
   },
   "custom/gsr": {
     "exec": "/home/satya/.local/bin/scripts/gsr_status",
@@ -148,7 +148,7 @@
     "tooltip": true
   },
   "bluetooth": {
-    "on-click": "pgrep -x bluetui > /dev/null || hyprctl dispatch \"hl.dsp.exec_cmd('foot -e bluetui', { workspace = 'current' })\"",
+    "on-click": "pgrep -x bluetui > /dev/null || hyprctl dispatch \"hl.dsp.exec_cmd('foot -e bluetui')\"",
     "format-no-controller": "",
     "format-disabled": "...", //use rfkill to check 
     "format-off": "󰂲", // controller power off
@@ -202,7 +202,7 @@
     },
     "reverse-scrolling": true,
     "tooltip-format": "{desc}",
-    "on-click": "pgrep -x pavucontrol > /dev/null || hyprctl dispatch \"hl.dsp.exec_cmd('pavucontrol -t 3', { workspace = 'current' })\"",
+    "on-click": "pgrep -x pavucontrol > /dev/null || hyprctl dispatch \"hl.dsp.exec_cmd('pavucontrol -t 3')\"",
     "scroll-step": 1
   },
   "custom/mic": {
@@ -211,7 +211,7 @@
     "interval": 1,
     "format": "{}",
     "return-type": "json",
-    "on-click": "pgrep -x pavucontrol > /dev/null || hyprctl dispatch \"hl.dsp.exec_cmd('pavucontrol -t 4', { workspace = 'current' })\"",
+    "on-click": "pgrep -x pavucontrol > /dev/null || hyprctl dispatch \"hl.dsp.exec_cmd('pavucontrol -t 4')\"",
     "tooltip": true
   },
   "group/audio": {
@@ -253,7 +253,7 @@
       "warning": 70,
       "critical": 85
     },
-    "on-click": "pgrep -x btop > /dev/null || hyprctl dispatch \"hl.dsp.exec_cmd('foot -e btop', { workspace = 'current' })\""
+    "on-click": "pgrep -x btop > /dev/null || hyprctl dispatch \"hl.dsp.exec_cmd('foot -e btop')\""
   },
   "cpu": {
     "interval": 2,
@@ -264,7 +264,7 @@
       "warning": 70,
       "critical": 85
     },
-    "on-click": "pgrep -x nvtop > /dev/null || hyprctl dispatch \"hl.dsp.exec_cmd('foot -e nvtop', { workspace = 'current' })\"",
+    "on-click": "pgrep -x nvtop > /dev/null || hyprctl dispatch \"hl.dsp.exec_cmd('foot -e nvtop')\"",
     "tooltip": true
   },
   "temperature": {
@@ -319,13 +319,13 @@
     "tooltip-format-disconnected": "wifi disconnected",
     "tooltip-format-disabled": "wifi disabled",
     "tooltip-format-linked": "{ifname} is Up but NO IP assigned",
-    "on-click": "pgrep -x impala > /dev/null || hyprctl dispatch \"hl.dsp.exec_cmd('foot -e impala', { workspace = 'current' })\""
+    "on-click": "pgrep -x impala > /dev/null || hyprctl dispatch \"hl.dsp.exec_cmd('foot -e impala')\""
   },
   "custom/power": {
     "tooltip": true,
     "tooltip-format": "Exit menu",
     "format-icons": "",
     "format": "{icon}",
-    "on-click": "hyprctl dispatch \"hl.dsp.exec_cmd('wlogout -b 2 -s', { workspace = 'current' })\""
+    "on-click": "hyprctl dispatch \"hl.dsp.exec_cmd('wlogout -b 2 -s')\""
   }
 }
