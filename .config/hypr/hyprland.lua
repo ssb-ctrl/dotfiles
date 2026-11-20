@@ -12,7 +12,6 @@ require("modules.plugins")
 require("modules.autostart")
 
 hl.config({
-
 	-- ┏━ ┃┃┃┛┏━ ┏━ ┃  ┏━┛
 	-- ┃ ┃┃┃┃┃┃ ┃┃ ┃┃  ┏━┛
 	-- ━━ ━━┛┛┛ ┛━━ ━━┛━━┛
@@ -26,7 +25,7 @@ hl.config({
 	-- ━━┛━━┛┛ ┛━━┛━━┛━━┛┛┛ ┛━━┛
 	scrolling = {
 		fullscreen_on_one_column = false,
-		column_width = 0.73,
+		column_width = 0.7,
 		follow_min_visible = 1,
 		focus_fit_method = 0,
 		direction = "right",
@@ -37,7 +36,7 @@ hl.config({
 	-- ━━┛━━┛┛ ┛━━┛┛ ┛┛ ┛━━┛
 	general = {
 		border_size = 3,
-		gaps_in = 4,
+		gaps_in = 5,
 		gaps_out = 8,
 		-- gaps_workspaces = 0, -- [0,100] stacks with gaps_out
 		layout = "dwindle", -- "dwindle"/"master"/"scrolling"/"monocle"
@@ -150,7 +149,7 @@ hl.config({
 	--┃ ┃ ┃ ┃┃┏┏┛┏┛ ━━┃
 	--━━━┛━━┛┛┛ ┛┛ ┛━━┛
 	quirks = {
-		prefer_hdr = 1, -- 0 - disabled, 1 - always, 2 - gamescope only
+		prefer_hdr = 0, -- 0 - disabled, 1 - always, 2 - gamescope only
 	},
 
 	--┏━┛┏━┛┏━┃┏━┛┃ ┃┏━┛━┏┛┏━┛┏┏

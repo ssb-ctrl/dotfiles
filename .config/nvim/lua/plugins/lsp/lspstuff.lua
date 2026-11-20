@@ -75,9 +75,7 @@ return {
 		})
 
 		-- Enable language servers manually installed via mason
-		-- vim.lsp.enable({
-		--
-		-- })
+		-- vim.lsp.enable({})
 
 		-- LSP keymaps
 		-- Documentation

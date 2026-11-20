@@ -21,6 +21,14 @@ hl.window_rule({
 	},
 	no_focus = true,
 })
+hl.window_rule({
+	name = "make screenshot annotation output float",
+	match = {
+		class = "satty",
+	},
+	float = true,
+	center = true,
+})
 
 -- ┃  ┏━┃┃ ┃┏━┛┏━┃
 -- ┃  ┏━┃━┏┛┏━┛┏┏┛

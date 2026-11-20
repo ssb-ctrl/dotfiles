@@ -7,7 +7,7 @@
 local mainMod = "SUPER" -- sets "Windows" key as main modifier
 
 -- General
-hl.bind(mainMod .. "+ALT+RETURN", hl.dsp.exec_cmd("kitty --single-instance"))
+hl.bind("CTRL+grave", hl.dsp.exec_cmd("kitty --single-instance"))
 -- hl.bind(mainMod .. "+ALT+RETURN", hl.dsp.exec_cmd("kitty"))
 hl.bind(mainMod .. "+RETURN", hl.dsp.exec_cmd("foot"))
 hl.bind(mainMod .. "+F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" })) -- mode can be “maximized” and “fullscreen”
@@ -155,11 +155,23 @@ hl.bind(mainMod .. "+ALT+Delete", function()
 end)
 
 -- Screenshot utility (hyprshot+satty)
+-- hl.bind(mainMod .. "+O", function()
+-- 	hl.exec_cmd("hyprshot -z --raw -m region | GDK_BACKEND=x11 satty -f '-' --resize 600x600")
+-- end)
+-- hl.bind(mainMod .. "+P", function()
+-- 	hl.exec_cmd("hyprshot -z --raw -m active | GDK_BACKEND=x11 satty -f '-' --resize 600x600")
+-- end)
+-- hl.bind(mainMod .. "+W", function()
+-- 	hl.exec_cmd("hyprshot -z --raw -m window | GDK_BACKEND=x11 satty -f '-' --resize 600x600")
+-- end)
+-- hl.bind(mainMod .. "+A", function()
+-- 	hl.exec_cmd("hyprshot -z --raw -m output | GDK_BACKEND=x11 satty -f '-' --resize 600x600")
+-- end)
 hl.bind(mainMod .. "+O", function()
-	hl.exec_cmd("hyprshot -z --raw -m region | satty -f '-' --resize 600x600")
+	hl.exec_cmd("gsr-ui-cli take-screenshot-region")
 end)
 hl.bind(mainMod .. "+P", function()
-	hl.exec_cmd("hyprshot -z --raw -m active -m window | satty -f '-' --resize 600x600")
+	hl.exec_cmd("gsr-ui-cli take-screenshot-window")
 end)
 
 -- hyprsunset

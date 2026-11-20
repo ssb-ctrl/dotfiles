@@ -134,15 +134,15 @@ tooltip {
 #custom-nightlight.on {
   color: @orange;
   /* border: 1px solid @orange; */
-  padding-left: 7px;
-  padding-right: 7px;
+  padding-left: 6px;
+  padding-right: 6px;
 }
 
 #custom-nightlight.off {
   color: @fg-dark;
   /* border: 1px solid @fg-dark; */
-  padding-left: 7px;
-  padding-right: 7px;
+  padding-left: 6px;
+  padding-right: 6px;
 }
 
 #clock {
@@ -170,9 +170,8 @@ tooltip {
 
 #custom-powerprofile.balanced {
   color: @fg;
-  padding-right: 7px;
-  padding-left: 7px;
-  font-size: 11px;
+  padding-right: 6px;
+  padding-left: 6px;
 }
 
 #custom-powerprofile.powersaver {
