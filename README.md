@@ -19,12 +19,13 @@ List of applications and tools I use.
 | Terminal 🖥️            | kitty, foot                            |
 | Shell 🐚               | zsh                                    |
 | System info 🖼️         | fastfetch                              |
-| File Manager 📁        | thunar, yazi                           |
-| Editor 📝              | neovim                                 |
-| Browser 🌐             | zen, helium, librewolf                 |
+| File Manager 📁        | luciole, yazi                          |
+| Editor 📝              | neovim, zed                            |
+| Browser 🌐             | zen, chrome, librewolf                 |
 | Game Launcher 🎮       | lutris + steam                         |
 | Status Bar 📊          | waybar                                 |
 | Launcher 🚀            | fuzzel                                 |
+| voice-to-text dictation 🎙️| voxtype                                |
 | Notifications 🔔       | mako                                   |
 | Firewall 🛡️            | ufw                                    |
 | Lockscreen 🔒          | hyprlock                               |
@@ -35,14 +36,14 @@ List of applications and tools I use.
 | File Sharing 📤        | localsend                              |
 | Wallpaper Utility 🌄   | awww(previously swww)                  |
 | Screenshot Tool 📸     | hyprshot + satty                       |
-| Screen Recording 📹    | gpu-screen-recorder(gsr)               |
+| Screen Recording 📹    | gpu-screen-recorder(gsr), obs-studio   |
 | Password Manager 🔑    | keepassxc                              |
 | Resource Monitor 📈    | btop                                   |
 | Notes 🧠               | obsidian                               |
 | Clipboard Manager 📋   | cliphist                               |
 | GTK Theme Manager 🎨   | nwg-look                               |
 | QT Theme Manager 🎨    | kvantum                                |
-| Global font ✒️         | caskaydiacove nerd font                |
+| Global font ✒️         | openmono kinky                         |
 | Global Theme 🎨        | tokyonight moon                        |
 | Icons Theme 🎨         | kora + neuwaita                        |
 | Cursor Theme 🎨        | bibata-modern-ice                      |

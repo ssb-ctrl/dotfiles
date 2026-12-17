@@ -25,7 +25,7 @@ hl.config({
 	-- ━━┛━━┛┛ ┛━━┛━━┛━━┛┛┛ ┛━━┛
 	scrolling = {
 		fullscreen_on_one_column = false,
-		column_width = 0.7,
+		column_width = 0.72,
 		follow_min_visible = 1,
 		focus_fit_method = 0,
 		direction = "right",
@@ -35,7 +35,7 @@ hl.config({
 	-- ┃ ┃┏━┛┃ ┃┏━┛┏┏┛┏━┃┃
 	-- ━━┛━━┛┛ ┛━━┛┛ ┛┛ ┛━━┛
 	general = {
-		border_size = 3,
+		border_size = 2,
 		gaps_in = 5,
 		gaps_out = 8,
 		-- gaps_workspaces = 0, -- [0,100] stacks with gaps_out
@@ -53,8 +53,8 @@ hl.config({
 		active_opacity = 1,
 		inactive_opacity = 1,
 		fullscreen_opacity = 1,
-		rounding = 12,
-		rounding_power = 8,
+		-- rounding = 12,
+		-- rounding_power = 8,
 		dim_inactive = true,
 		dim_strength = 0.15,
 

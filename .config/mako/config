@@ -7,8 +7,9 @@ background-color=#212337FF
 text-color=#c0caf5ff
 #border-color=#97e7fd
 border-color=#82aaff
-border-size=3
-border-radius=10
+border-size=2
+border-radius=0
+#border-radius=10
 width=275
 height=200
 

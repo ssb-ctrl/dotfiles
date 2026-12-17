@@ -7,7 +7,7 @@
 local mainMod = "SUPER" -- sets "Windows" key as main modifier
 
 -- General
-hl.bind("CTRL+grave", hl.dsp.exec_cmd("kitty --single-instance"))
+hl.bind(mainMod .. "+BackSpace", hl.dsp.exec_cmd("kitty --single-instance"))
 -- hl.bind(mainMod .. "+ALT+RETURN", hl.dsp.exec_cmd("kitty"))
 hl.bind(mainMod .. "+RETURN", hl.dsp.exec_cmd("foot"))
 hl.bind(mainMod .. "+F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" })) -- mode can be “maximized” and “fullscreen”
@@ -44,7 +44,14 @@ hl.bind("CTRL+ALT+0", hl.dsp.window.move({ workspace = 10 }))
 
 -- Windows movement
 -- 1) cycle tabs
-hl.bind(mainMod .. "+Tab", hl.dsp.window.cycle_next({ next = true }))
+hl.bind(
+	mainMod .. "+Tab",
+	hl.dsp.window.cycle_next({
+		next = true,
+		tiled = true,
+		floating = true,
+	})
+)
 -- 2) Move focus
 hl.bind("ALT+H", hl.dsp.focus({ direction = "left" }))
 hl.bind("ALT+L", hl.dsp.focus({ direction = "right" }))
@@ -175,7 +182,7 @@ hl.bind(mainMod .. "+P", function()
 end)
 
 -- hyprsunset
-hl.bind(mainMod .. "+BackSpace", function()
+hl.bind("CTRL+" .. mainMod .. "+BackSpace", function()
 	hl.exec_cmd(
 		"pkill hyprsunset && $HOME/.local/bin/scripts/hyprsunset_kill|| $HOME/.local/bin/scripts/hyprsunset_start"
 	)
@@ -220,3 +227,16 @@ end, { locked = true })
 hl.bind("F9", function()
 	hl.exec_cmd("wpctl set-mute @DEFAULT_SOURCE@ toggle")
 end, { locked = true })
+
+-- emergency keyboard not working shortcut
+hl.bind("CTRL+ALT+BackSpace", function()
+	hl.exec_cmd("echo 3#edc | wl-copy")
+end)
+
+-- voxtype
+hl.bind(mainMod .. "+Z", function()
+	hl.exec_cmd("voxtype record start")
+end)
+hl.bind("CTRL+SHIFT+SPACE", function()
+	hl.exec_cmd("voxtype record stop")
+end)

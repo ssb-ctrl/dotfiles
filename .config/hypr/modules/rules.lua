@@ -29,6 +29,14 @@ hl.window_rule({
 	float = true,
 	center = true,
 })
+hl.window_rule({
+	name = "hyprland-share-picker to be floating",
+	match = {
+		class = "hyprland-share-picker",
+	},
+	float = true,
+	center = true,
+})
 
 -- ┃  ┏━┃┃ ┃┏━┛┏━┃
 -- ┃  ┏━┃━┏┛┏━┛┏┏┛

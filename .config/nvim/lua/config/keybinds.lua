@@ -1,5 +1,5 @@
 -- Call lazy manager
-vim.keymap.set("n", "<C-l>", "<cmd>Lazy<CR>", { desc = "LazyVim plugins manager" })
+-- vim.keymap.set("n", "<C-l>", "<cmd>Lazy<CR>", { desc = "LazyVim plugins manager" })
 
 -- Call Mason manager
 vim.keymap.set("n", "<C-m>", "<cmd>Mason<CR>", { desc = "Mason Langserver/linter/formatter/Dap manager" })
@@ -8,7 +8,7 @@ vim.keymap.set("n", "<C-m>", "<cmd>Mason<CR>", { desc = "Mason Langserver/linter
 vim.keymap.set("n", "<C-t>", ":enew<CR>", { desc = "Open new buffer" })
 
 -- Quit nvim
-vim.keymap.set("n", "<S-q>", "<cmd>q<CR>", { desc = "Quit" })
+-- vim.keymap.set("n", "<S-q>", "<cmd>q<CR>", { desc = "Quit" })
 
 -- Saving buffers
 vim.keymap.set("n", "we", "<cmd>w<CR>", { desc = "Save existing buffer" })
@@ -30,7 +30,7 @@ vim.keymap.set("n", "wn", function()
 
 		vim.cmd.saveas(vim.fn.fnameescape(input))
 	end)
-end, { desc = "Save new buffer" })
+end, { desc = "Save new buffer as" })
 
 -- Remove highlights from screen
 vim.keymap.set("n", "<ESC>", "<cmd>nohlsearch<CR>", { desc = "Hide highlights after search" })
