@@ -152,10 +152,12 @@ eval "$(starship init zsh)"
 autoload zmv
 
 #ALIAS
+alias start='systemctl --user start voxtype.service'
+alias restart='systemctl --user restart voxtype.service'
+alias stop='systemctl --user stop voxtype.service'
 alias c='clear'
-alias restart='systemctl restart NetworkManager.service'
-alias start='systemctl start bluetooth.service'
-alias stop='systemctl stop bluetooth.service'
+alias bstart='systemctl start bluetooth.service'
+alias bstop='systemctl stop bluetooth.service'
 alias ls='eza --color=auto --icons=always -F=always'
 alias ll='ls --long --show-symlinks --group' # --time-style=+%d-%m-%Y^%H:%M  --total-size
 alias lt='ls --tree -L 1'

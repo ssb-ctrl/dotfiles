@@ -234,7 +234,7 @@ hl.bind("CTRL+ALT+BackSpace", function()
 end)
 
 -- voxtype
-hl.bind(mainMod .. "+Z", function()
+hl.bind(mainMod .. "+X", function()
 	hl.exec_cmd("voxtype record start")
 end)
 hl.bind("CTRL+SHIFT+SPACE", function()
