@@ -8,7 +8,6 @@ local mainMod = "SUPER" -- sets "Windows" key as main modifier
 
 -- General
 hl.bind(mainMod .. "+BackSpace", hl.dsp.exec_cmd("kitty --single-instance"))
--- hl.bind(mainMod .. "+ALT+RETURN", hl.dsp.exec_cmd("kitty"))
 hl.bind(mainMod .. "+RETURN", hl.dsp.exec_cmd("foot"))
 hl.bind(mainMod .. "+F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" })) -- mode can be “maximized” and “fullscreen”
 hl.bind(mainMod .. "+SHIFT+F", hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" })) -- mode can be “maximized” and “fullscreen”

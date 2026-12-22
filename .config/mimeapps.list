@@ -7,6 +7,7 @@ image/png=viewnior.desktop
 text/javascript=nvim.desktop
 text/markdown=dev.zed.Zed.desktop
 x-scheme-handler/opencode=ai.opencode.desktop.desktop
+application/pdf=app.zen_browser.zen.desktop
 
 [Added Associations]
 x-scheme-handler/t3code=com.t3tools.T3Code.desktop;
@@ -14,3 +15,4 @@ image/png=viewnior.desktop;
 inode/directory=kitty-open.desktop;
 text/javascript=nvim.desktop;
 text/markdown=dev.zed.Zed.desktop;
+application/pdf=app.zen_browser.zen.desktop;

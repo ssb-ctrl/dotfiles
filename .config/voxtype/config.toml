@@ -1,0 +1,96 @@
+engine = "cohere"
+[hotkey]
+enabled = false
+key = "HOME"
+mode = "push_to_talk"
+
+[output]
+mode = "type"
+fallback_to_clipboard = true
+auto_submit = false
+shift_enter_newlines = false
+pre_type_delay_ms = 0
+
+[output.notification]
+on_recording_start = true
+on_recording_stop = true
+on_transcription = false
+show_engine_icon = true
+
+[whisper]
+model = "base.en"
+mode = "local"
+language = "auto"
+translate = false
+flash_attention = false
+on_demand_loading = false
+gpu_isolation = false
+
+[osd]
+enabled = false
+frontend = "auto"
+style = "default"
+layout = "compact"
+position = "bottom-center"
+width_px = 400
+height_px = 48
+margin_px = 24
+top_margin = 0.85
+opacity = 0.95
+waveform_window_secs = 3.0
+peak_decay_db_per_sec = 6.0
+waveform_gain = 10.0
+
+[status]
+icon_theme = "material"
+
+[audio]
+device = "default"
+max_duration_secs = 120
+keep_failed_recordings = true
+pause_media = false
+duck_media = false
+duck_media_volume_percent = 34
+duck_media_fade_ms = 150
+
+[audio.dead_input]
+enabled = true
+window_ms = 5000
+threshold_dbfs = -100.0
+
+[audio.feedback]
+enabled = false
+theme = "default"
+volume = 0.7
+
+[text]
+spoken_punctuation = true
+filter_filler_words = true
+
+[text.replacements]
+comma = ","
+slash = "/"
+dot = "."
+Tilda = "~"
+
+[vad]
+enabled = false
+backend = "auto"
+threshold = 0.5
+
+[meeting]
+enabled = false
+
+[cohere]
+model = "cohere-transcribe-03-2026-Q4_K_M.gguf"
+language = "en"
+on_demand_loading = false
+
+[moonshine]
+model = "base"
+quantized = true
+on_demand_loading = false
+
+[parakeet]
+model = "parakeet-tdt-0.6b-v3-int8"
+on_demand_loading = false
